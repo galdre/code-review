@@ -1,5 +1,7 @@
 # code-review
 
+**No longer maintained here:** see [galdre/skillz](https://github.com/galdre/skillz) for the latest version
+
 A Claude Code skill for interactive, multi-agent review of a PR or commit.
 
 The skill is named `galdre-code-review`, because Claude Code has a built-in `code-review` skill.
